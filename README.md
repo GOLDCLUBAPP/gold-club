@@ -1,1 +1,1 @@
-# gold-club
+# GoldClubWallet
